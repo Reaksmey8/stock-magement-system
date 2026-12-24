@@ -23,7 +23,7 @@ public class Supplier {
     @Column(nullable = false, unique = true, length = 100)
     private String name;
 
-    @Column(nullable = false, unique = true, length = 12)
+    @Column(nullable = false, unique = true, length = 30)
     private String phoneNumber;
 
     @Column(nullable = false, unique = true, length = 40)

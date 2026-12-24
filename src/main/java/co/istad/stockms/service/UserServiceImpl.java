@@ -95,7 +95,6 @@ public class UserServiceImpl implements UserService{
                     "Password and confirm password do not match");
         }
 
-
         // transfer or map dto to entity
         User user = userMapper.mapUserCreateRequestToUser(createUserRequest);
         user.setIsActive(true);
