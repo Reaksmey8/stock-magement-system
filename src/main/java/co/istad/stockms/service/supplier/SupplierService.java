@@ -1,8 +1,8 @@
-package co.istad.stockms.service;
+package co.istad.stockms.service.supplier;
 
-import co.istad.stockms.dto.CreateSupplierRequest;
-import co.istad.stockms.dto.SupplierResponse;
-import co.istad.stockms.dto.UpdateSupplierRequest;
+import co.istad.stockms.dto.supplier.CreateSupplierRequest;
+import co.istad.stockms.dto.supplier.SupplierResponse;
+import co.istad.stockms.dto.supplier.UpdateSupplierRequest;
 import org.springframework.data.domain.Page;
 
 import java.util.UUID;

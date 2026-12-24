@@ -1,6 +1,4 @@
-package co.istad.stockms.dto;
-
-import java.util.UUID;
+package co.istad.stockms.dto.user;
 
 public record PatchUserById(
         String name,

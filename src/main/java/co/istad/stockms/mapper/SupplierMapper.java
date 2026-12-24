@@ -1,8 +1,8 @@
 package co.istad.stockms.mapper;
 
-import co.istad.stockms.dto.CreateSupplierRequest;
-import co.istad.stockms.dto.SupplierResponse;
-import co.istad.stockms.dto.UpdateSupplierRequest;
+import co.istad.stockms.dto.supplier.CreateSupplierRequest;
+import co.istad.stockms.dto.supplier.SupplierResponse;
+import co.istad.stockms.dto.supplier.UpdateSupplierRequest;
 import co.istad.stockms.model.Supplier;
 import org.mapstruct.BeanMapping;
 import org.mapstruct.Mapper;

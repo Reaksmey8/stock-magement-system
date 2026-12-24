@@ -1,8 +1,8 @@
 package co.istad.stockms.mapper;
 
-import co.istad.stockms.dto.CreateUserRequest;
-import co.istad.stockms.dto.PatchUserById;
-import co.istad.stockms.dto.UserResponse;
+import co.istad.stockms.dto.user.CreateUserRequest;
+import co.istad.stockms.dto.user.PatchUserById;
+import co.istad.stockms.dto.user.UserResponse;
 import co.istad.stockms.model.User;
 import org.mapstruct.BeanMapping;
 import org.mapstruct.Mapper;

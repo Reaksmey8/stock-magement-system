@@ -1,4 +1,4 @@
-package co.istad.stockms.dto;
+package co.istad.stockms.dto.product;
 
 import java.math.BigDecimal;
 

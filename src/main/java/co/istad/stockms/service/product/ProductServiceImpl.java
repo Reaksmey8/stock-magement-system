@@ -1,6 +1,6 @@
-package co.istad.stockms.service;
+package co.istad.stockms.service.product;
 
-import co.istad.stockms.dto.CreateProductRequest;
+import co.istad.stockms.dto.product.CreateProductRequest;
 import co.istad.stockms.model.Product;
 import co.istad.stockms.repository.ProductRepository;
 import lombok.RequiredArgsConstructor;

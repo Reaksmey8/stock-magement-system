@@ -1,9 +1,9 @@
 package co.istad.stockms.controller;
 
-import co.istad.stockms.dto.CreateSupplierRequest;
-import co.istad.stockms.dto.SupplierResponse;
-import co.istad.stockms.dto.UpdateSupplierRequest;
-import co.istad.stockms.service.SupplierService;
+import co.istad.stockms.dto.supplier.CreateSupplierRequest;
+import co.istad.stockms.dto.supplier.SupplierResponse;
+import co.istad.stockms.dto.supplier.UpdateSupplierRequest;
+import co.istad.stockms.service.supplier.SupplierService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;

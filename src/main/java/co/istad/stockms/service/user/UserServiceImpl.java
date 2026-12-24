@@ -1,9 +1,9 @@
-package co.istad.stockms.service;
+package co.istad.stockms.service.user;
 
-import co.istad.stockms.dto.CreateUserRequest;
-import co.istad.stockms.dto.PatchUserById;
-import co.istad.stockms.dto.UpdateUserRequest;
-import co.istad.stockms.dto.UserResponse;
+import co.istad.stockms.dto.user.CreateUserRequest;
+import co.istad.stockms.dto.user.PatchUserById;
+import co.istad.stockms.dto.user.UpdateUserRequest;
+import co.istad.stockms.dto.user.UserResponse;
 import co.istad.stockms.mapper.UserMapper;
 import co.istad.stockms.model.User;
 import co.istad.stockms.repository.UserRepository;

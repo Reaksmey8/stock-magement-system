@@ -1,10 +1,10 @@
 package co.istad.stockms.controller;
 
-import co.istad.stockms.dto.CreateUserRequest;
-import co.istad.stockms.dto.PatchUserById;
-import co.istad.stockms.dto.UpdateUserRequest;
-import co.istad.stockms.dto.UserResponse;
-import co.istad.stockms.service.UserService;
+import co.istad.stockms.dto.user.CreateUserRequest;
+import co.istad.stockms.dto.user.PatchUserById;
+import co.istad.stockms.dto.user.UpdateUserRequest;
+import co.istad.stockms.dto.user.UserResponse;
+import co.istad.stockms.service.user.UserService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;

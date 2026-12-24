@@ -1,4 +1,4 @@
-package co.istad.stockms.dto;
+package co.istad.stockms.dto.user;
 
 public record UpdateUserRequest(
         String name,
