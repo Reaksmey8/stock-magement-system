@@ -11,6 +11,9 @@ import java.util.List;
 
 public interface CategoryRepository extends JpaRepository<Category, Integer> {
 
+    boolean existsByNameIgnoreCase(String name);
+    boolean existsByParentCategoryId(Integer id);
+
     @Transactional
     @Modifying
     @Query("UPDATE Category c SET c.icon = ?1 WHERE c.id = ?2")
